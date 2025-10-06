@@ -76,3 +76,6 @@ Left Arrow - Move left
 Right Arrow - Move right
 
 ESC - Restart the game (on the Game Over screen)
+
+
+🛠️ Development Note: This project was developed with assistance from the Gemini AI model.
