@@ -1,7 +1,9 @@
-🚀 1D Dodge Game: The Line Jumper (Tkinter/Pygame)
+**🚀 1D Dodge Game: The Line Jumper (Tkinter/Pygame)**
+
 The Line Jumper is a simple side-scrolling arcade game (1D simulation) developed in Python using Tkinter for the graphical interface and Pillow for handling image sprites. The objective is to jump and move horizontally to dodge waves of obstacles moving toward you.
 
 ✨ Features
+
 Hybrid 1D/2D Movement: Lateral movement along the X-axis (1D) with jumping physics (gravity and velocity) in the Y-axis (2D).
 
 Enemy Generation: Enemies are generated in staggered series with random heights (ground level and in the air).
@@ -15,6 +17,7 @@ Custom Sprite Support: Easy integration of external PNG images for the player (I
 Optional Audio: Support for background music using the Pygame library (requires an external audio file).
 
 🛠️ Requirements and Installation
+
 This script requires Python 3.x and the following libraries:
 
 Tkinter (Generally included with standard Python).
@@ -35,32 +38,23 @@ Run the script:
 python game_logic.py
 
 🖼️ Custom Sprites and Audio
+
 The script is configured to automatically load your own image files if you place them in the same folder as game_logic.py.
 
 Player Sprites
 To customize the character, create PNG files of an appropriate size (ideally square, as they are resized to SPRITE_SIZE = 30) and name them exactly as follows:
 
-File Name
-
-Sprite State
-
 Description
 
-player_idle.png
-
-Idle (Normal)
+player_idle.png - Idle (Normal)
 
 The standard character sprite.
 
-player_hit.png
-
-Hit (Struck)
+player_hit.png - Hit (Struck)
 
 The sprite briefly shown after a collision.
 
-player_dead.png
-
-Dead (Game Over)
+player_dead.png - Dead (Game Over)
 
 The sprite shown when the player runs out of lives.
 
@@ -74,23 +68,11 @@ bg_music.mp3
 If this file does not exist or Pygame is not installed, the music will be disabled without causing errors.
 
 🕹️ Controls
-Key
 
-Action
+Space - Jump
 
-Space
+Left Arrow - Move left
 
-Jump
+Right Arrow - Move right
 
-Left Arrow
-
-Move left
-
-Right Arrow
-
-Move right
-
-ESC
-
-Restart the game (on the Game Over screen)
-
+ESC - Restart the game (on the Game Over screen)
